@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dino Run</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="&#1048;&#1075;&#1088;&#1072; Dino Run">
+    <header class="top-panel">
+      <div>
+        <p class="eyebrow">Color Dino</p>
+        <h1>Dino Run</h1>
+      </div>
+      <div class="scores" aria-label="&#1057;&#1095;&#1077;&#1090;">
+        <span>&#1057;&#1095;&#1077;&#1090;: <strong id="score">0</strong></span>
+        <span>&#1056;&#1077;&#1082;&#1086;&#1088;&#1076;: <strong id="bestScore">0</strong></span>
+      </div>
+    </header>
+
+    <section class="game" id="game" tabindex="0" aria-label="&#1048;&#1075;&#1088;&#1086;&#1074;&#1086;&#1077; &#1087;&#1086;&#1083;&#1077;">
+      <div class="sun" aria-hidden="true"></div>
+      <div class="cloud cloud-one" aria-hidden="true"></div>
+      <div class="cloud cloud-two" aria-hidden="true"></div>
+      <div class="hills" aria-hidden="true"></div>
+      <div class="track" aria-hidden="true"></div>
+      <div class="dino" id="dino" aria-label="Dino">
+        <span class="dino-leg leg-left" aria-hidden="true"></span>
+        <span class="dino-leg leg-right" aria-hidden="true"></span>
+        <span class="dino-arm" aria-hidden="true"></span>
+        <span class="dino-spike spike-one" aria-hidden="true"></span>
+        <span class="dino-spike spike-two" aria-hidden="true"></span>
+        <span class="dino-spike spike-three" aria-hidden="true"></span>
+      </div>
+      <div class="message" id="message">
+        <strong>Dino Run</strong>
+        <span>&#1053;&#1072;&#1078;&#1084;&#1080; Space &#1080;&#1083;&#1080; &#1090;&#1072;&#1087;&#1085;&#1080; &#1101;&#1082;&#1088;&#1072;&#1085;</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
